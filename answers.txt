@@ -1,0 +1,4 @@
+Q1: Terraform noticed the container was deleted and recreated it to match the code.
+Q2: The state file isn't committed because it can contain sensitive information.
+Q3: Terraform creates infrastructure. Ansible installs and configures software.
+Q4: The cloud provider protects the physical servers. I protect my VM, passwords, and firewall.
